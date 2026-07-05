@@ -1,0 +1,28 @@
+
+DATA CLEANING SUMMARY
+======================
+Raw shape:      (63, 8)
+Cleaned shape:  (60, 8)
+Duplicates removed: 3
+
+Missing values BEFORE cleaning:
+customer_id        0
+full_name          0
+gender             8
+age               16
+annual_income     10
+country            6
+join_date          0
+spending_score     8
+
+Missing values AFTER cleaning:
+customer_id       0
+full_name         0
+gender            0
+age               0
+annual_income     0
+country           0
+join_date         0
+spending_score    0
+
+Columns renamed to: ['customer_id', 'full_name', 'gender', 'age', 'annual_income', 'country', 'join_date', 'spending_score']

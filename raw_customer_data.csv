@@ -1,0 +1,64 @@
+Customer ID ,Full Name,Gender,Age,Annual Income,Country ,Join Date,Spending Score
+1001,Arjun Rao,male,150.0,55000.0,India,2020-04-02,35.0
+1002,Olivia Brown,male,150.0,90000.0,,24/04/2022,95.0
+1003,Amit Sharma,Male,30.0,40000.0,india,23/02/2022,50.0
+1004,Olivia Brown,female,50.0,90000.0,USA,07-16-2023,10.0
+1005,  Karan Mehta  ,M,40.0,55000.0,usa,2020-03-16,80.0
+1006,Priya Verma,male,22.0,55000.0,usa,05-21-2022,65.0
+1007,Karan Mehta,Male,60.0,25000.0,UK,11-Jun-2019,65.0
+1008,Sophia Turner,F,30.0,120000.0,uk,04/04/2019,50.0
+1009,Karan Mehta,FEMALE,30.0,,india,17/02/2021,65.0
+1010,  Neha Patel  ,F,40.0,55000.0,IND,2022-10-04,65.0
+1011,Olivia Brown,male,-5.0,40000.0,uk,2019-12-01,
+1012,Vikram Singh,FEMALE,150.0,90000.0,,2022-11-03,80.0
+1013,Sophia Turner,Male,18.0,,USA,04-01-2021,65.0
+1014,Priya Verma,Female,150.0,55000.0,uk,2022-09-04,
+1015,  Vikram Singh  ,,35.0,40000.0,IND,2023-03-06,65.0
+1016,Olivia Brown,female,45.0,55000.0,uk,2019-10-11,
+1017,Priya Verma,Male,25.0,120000.0,india,2023-06-11,95.0
+1018,Fatima Noor,male,45.0,90000.0,usa,19-Dec-2021,65.0
+1019,David Lee,Male,150.0,25000.0,,04-24-2023,80.0
+1020,  Priya Verma  ,FEMALE,25.0,70000.0,usa,18/01/2023,65.0
+1021,David Lee,M,22.0,,United Kingdom,09-20-2023,50.0
+1022,John Smith,F,60.0,,IND,11/05/2022,80.0
+1023,Neha Patel,Male,40.0,,india,05-05-2020,10.0
+1024,Sara Khan,male,150.0,70000.0,india,07/04/2023,35.0
+1025,  John Smith  ,,25.0,55000.0,United Kingdom,09-Mar-2020,50.0
+1026,Olivia Brown,FEMALE,-5.0,120000.0,usa,06-16-2021,
+1027,Priya Verma,Female,22.0,55000.0,USA,19/04/2022,50.0
+1028,Fatima Noor,Female,22.0,120000.0,India,13/04/2020,20.0
+1029,Ravi Kumar,Male,22.0,90000.0,United States,2020-07-24,
+1030,  Sara Khan  ,M,,70000.0,uk,2023-05-26,
+1031,Karan Mehta,female,22.0,25000.0,USA,26-Dec-2020,95.0
+1032,Vikram Singh,,-5.0,120000.0,India,05/05/2019,95.0
+1033,Olivia Brown,F,30.0,40000.0,india,2022-01-03,
+1034,John Smith,female,35.0,70000.0,IND,2023-11-26,20.0
+1035,  Neha Patel  ,male,-5.0,90000.0,India,11/07/2019,50.0
+1036,John Smith,female,50.0,40000.0,UK,01-May-2019,35.0
+1037,Vikram Singh,Male,35.0,,usa,07-Aug-2020,95.0
+1038,Olivia Brown,,30.0,55000.0,IND,2019-04-30,10.0
+1039,Olivia Brown,F,18.0,90000.0,India,26-Oct-2021,35.0
+1040,  Amit Sharma  ,male,22.0,90000.0,IND,14/10/2022,50.0
+1041,Vikram Singh,male,30.0,90000.0,uk,22/06/2022,20.0
+1042,Vikram Singh,F,30.0,120000.0,U.S.A,05-03-2020,65.0
+1043,Vikram Singh,M,-5.0,55000.0,,09-Oct-2020,20.0
+1044,Amit Sharma,,,25000.0,uk,06/01/2022,50.0
+1045,  David Lee  ,FEMALE,40.0,25000.0,IND,2021-01-26,65.0
+1046,John Smith,,150.0,55000.0,United Kingdom,29/09/2022,65.0
+1047,Ravi Kumar,male,35.0,25000.0,IND,01/03/2023,35.0
+1048,Rahul Gupta,FEMALE,30.0,120000.0,uk,02-21-2020,65.0
+1049,David Lee,,18.0,25000.0,U.S.A,26-Aug-2023,65.0
+1050,  Amit Sharma  ,Male,25.0,120000.0,United States,11-27-2019,
+1051,David Lee,female,18.0,25000.0,United Kingdom,16/11/2022,35.0
+1052,David Lee,Male,,90000.0,United States,2021-05-30,35.0
+1053,Amit Sharma,FEMALE,18.0,55000.0,United States,2022-10-28,50.0
+1054,Arjun Rao,male,60.0,,United States,25-Jun-2022,35.0
+1055,  Ravi Kumar  ,Female,25.0,70000.0,IND,03/01/2020,80.0
+1056,Karan Mehta,female,150.0,,,2020-06-30,35.0
+1057,Karan Mehta,male,18.0,,usa,31-Mar-2020,50.0
+1058,Sophia Turner,,35.0,,United States,2020-04-01,10.0
+1059,Arjun Rao,Female,40.0,55000.0,usa,03/05/2023,65.0
+1060,  Emma Watson  ,female,60.0,55000.0,,25/08/2019,65.0
+1004,Olivia Brown,female,50.0,90000.0,USA,07-16-2023,10.0
+1011,Olivia Brown,male,-5.0,40000.0,uk,2019-12-01,
+1026,Olivia Brown,FEMALE,-5.0,120000.0,usa,06-16-2021,
